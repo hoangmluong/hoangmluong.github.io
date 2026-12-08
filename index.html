@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoang M. Luong</title>
+<meta name="claude:search" content="A multi-page personal academic website for a university researcher, with pages for research, about, publications with journal covers, news, and contact. White pages with a serif heading, crimson accents, and research cards illustrated with rendered device pictures. The publication list can be filtered by topic, searched, and limited to lead-author papers.">
+<meta name="description" content="Personal website of Hoang M. Luong, Department of Electrical Engineering, Chulalongkorn University: research in semiconductors, photonics, and sensors.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238c1d2c'/%3E%3Cpath d='M6 22h20M6 17h20M6 12h20' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#8c1d2c"/><path d="M6 22h20M6 17h20M6 12h20" stroke="#fff" stroke-width="2.4"/></svg>
+      Hoang M. Luong
+    </a>
+    <nav aria-label="Pages"><a href="research.html">Research</a><a href="about.html">About</a><a href="publications.html">Publications</a><a href="news.html">News</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="band hero">
+  <div class="wrap">
+    <h1 class="sr">Hoang M. Luong</h1>
+    <p class="lead">We do research in semiconductors, photonics, and sensors at the Department of Electrical Engineering, Chulalongkorn University, Bangkok.</p>
+    <div class="cta"><a class="btn fill" href="research.html">Research</a><a class="btn" href="publications.html">Publications</a></div>
+    <div class="latest">
+      <h2>Latest news</h2>
+      <ul class="news" id="news-latest"></ul>
+      <p><a href="news.html">All news</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Hoang M. Luong · Department of Electrical Engineering, Chulalongkorn University</span><span>Last updated December 2026</span></div></footer>
+
+<script src="news.js"></script>
+<script>
+{
+  document.querySelectorAll('a.em').forEach(a => {
+    a.href = 'mailto:' + ['hoang.l', 'chula.ac.th'].join(String.fromCharCode(64));
+  });
+  const N = window.NEWS || [];
+  const li = n => '<li><time>' + n.d + '</time><div>' + n.t + '</div></li>';
+  const all = document.getElementById('news-all'), latest = document.getElementById('news-latest');
+  if (all) all.innerHTML = N.map(li).join('');
+  if (latest) latest.innerHTML = N.slice(0, 3).map(li).join('');
+}
+</script>
+</body>
+</html>

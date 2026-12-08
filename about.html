@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Hoang M. Luong</title>
+<meta name="claude:search" content="A multi-page personal academic website for a university researcher, with pages for research, about, publications with journal covers, news, and contact. White pages with a serif heading, crimson accents, and research cards illustrated with rendered device pictures. The publication list can be filtered by topic, searched, and limited to lead-author papers.">
+<meta name="description" content="About Hoang M. Luong: appointments and education.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238c1d2c'/%3E%3Cpath d='M6 22h20M6 17h20M6 12h20' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#8c1d2c"/><path d="M6 22h20M6 17h20M6 12h20" stroke="#fff" stroke-width="2.4"/></svg>
+      Hoang M. Luong
+    </a>
+    <nav aria-label="Pages"><a href="research.html">Research</a><a href="about.html" aria-current="page">About</a><a href="publications.html">Publications</a><a href="news.html">News</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="band" id="people">
+  <div class="wrap">
+    <h1 class="pt">About</h1>
+    <div class="pi solo">
+      <div>
+        <h3>Dr. Hoang M. Luong</h3>
+        <p class="mute" style="margin-bottom:.6em">Faculty member, Department of Electrical Engineering, Chulalongkorn University</p>
+                <div class="links">
+          <a class="em" href="contact.html">hoang.l [at] chula.ac.th</a>
+          <a href="https://scholar.google.com/citations?user=qIikl88AAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://www.researchgate.net/profile/Hoang-Luong-3">ResearchGate</a>
+          <a href="https://orcid.org/0000-0002-7792-4274">ORCID</a>
+        </div>
+        <div class="edu"><div><h3>Appointments</h3><ul>
+          <li>Faculty member, Department of Electrical Engineering, Chulalongkorn University<small>2025–present</small></li>
+          <li>Postdoctoral Scholar, Mitsubishi Chemical Center for Advanced Materials (MC-CAM), University of California, Santa Barbara<small>2021–2024</small></li></ul></div></div>
+        <div class="edu"><div><h3>Education</h3><ul>
+        <li>Ph.D. Physics, University of Georgia, USA<small>2016–2021</small></li>
+        <li>M.S. Physics, ENS Paris-Saclay, France<small>2014–2016</small></li>
+        <li>B.S. Materials Science, USTH, Vietnam<small>2011–2014</small></li></ul></div></div>
+      </div>
+    </div>
+      </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Hoang M. Luong · Department of Electrical Engineering, Chulalongkorn University</span><span>Last updated December 2026</span></div></footer>
+
+<script>
+{
+  document.querySelectorAll('a.em').forEach(a => {
+    a.href = 'mailto:' + ['hoang.l', 'chula.ac.th'].join(String.fromCharCode(64));
+  });
+  const N = window.NEWS || [];
+  const li = n => '<li><time>' + n.d + '</time><div>' + n.t + '</div></li>';
+  const all = document.getElementById('news-all'), latest = document.getElementById('news-latest');
+  if (all) all.innerHTML = N.map(li).join('');
+  if (latest) latest.innerHTML = N.slice(0, 3).map(li).join('');
+}
+</script>
+</body>
+</html>

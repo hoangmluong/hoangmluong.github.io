@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications · Hoang M. Luong</title>
+<meta name="claude:search" content="A multi-page personal academic website for a university researcher, with pages for research, about, publications with journal covers, news, and contact. White pages with a serif heading, crimson accents, and research cards illustrated with rendered device pictures. The publication list can be filtered by topic, searched, and limited to lead-author papers.">
+<meta name="description" content="Publications and journal covers of Hoang M. Luong.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238c1d2c'/%3E%3Cpath d='M6 22h20M6 17h20M6 12h20' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#8c1d2c"/><path d="M6 22h20M6 17h20M6 12h20" stroke="#fff" stroke-width="2.4"/></svg>
+      Hoang M. Luong
+    </a>
+    <nav aria-label="Pages"><a href="research.html">Research</a><a href="about.html">About</a><a href="publications.html" aria-current="page">Publications</a><a href="news.html">News</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="band soft" id="publications">
+  <div class="wrap">
+    <h1 class="pt">Publications</h1>
+    <p class="mute">† co-first author · * corresponding author · Full, up-to-date lists on <a href="https://scholar.google.com/citations?user=qIikl88AAAAJ&amp;hl=en">Google Scholar</a>, <a href="https://www.researchgate.net/profile/Hoang-Luong-3">ResearchGate</a>, and <a href="https://orcid.org/0000-0002-7792-4274">ORCID</a>.</p>
+    <div class="ptabs" role="tablist" aria-label="Publication types">
+      <button role="tab" id="tab-papers" aria-controls="papers" aria-selected="true">Papers</button>
+      <button role="tab" id="tab-patents" aria-controls="patents" aria-selected="false">Patents</button>
+      <button role="tab" id="tab-thesis" aria-controls="thesis" aria-selected="false">Thesis</button>
+    </div>
+    <div class="panel" id="papers" role="tabpanel" aria-labelledby="tab-papers">
+    <div class="covers">
+      <h3>Journal covers</h3>
+      <ul>
+        <li><a href="https://doi.org/10.1021/acsenergylett.6c01868"><img src="covers/acs-energy-lett-2026-v11-n10.jpg" alt="ACS Energy Letters cover, Oct 2026 · 11(10)" width="480" height="638" loading="lazy"><b>ACS Energy Letters</b><span>Oct 2026 · 11(10)</span><span class="ct">Thermally robust organic photodetectors</span></a></li>
+        <li><a href="https://doi.org/10.1002/adma.202406316"><img src="covers/adv-mater-2024-v36-n48.jpg" alt="Advanced Materials cover, Nov 2024 · 36(48)" width="480" height="638" loading="lazy"><b>Advanced Materials</b><span>Nov 2024 · 36(48)</span><span class="ct">Release-controlled transfer for light-based wireless communication</span></a></li>
+        <li><a href="https://doi.org/10.1016/j.joule.2024.04.002"><img src="covers/joule-2024-v8-n7.jpg" alt="Joule cover, Jul 2024 · 8(7)" width="480" height="638" loading="lazy"><b>Joule</b><span>Jul 2024 · 8(7)</span><span class="ct">Room-temperature-processed perovskite solar cells</span></a></li>
+        <li><a href="https://doi.org/10.1021/acsenergylett.3c02296"><img src="covers/acs-energy-lett-2024-v9-n4.jpg" alt="ACS Energy Letters cover, Apr 2024 · 9(4)" width="480" height="638" loading="lazy"><b>ACS Energy Letters</b><span>Apr 2024 · 9(4)</span><span class="ct">Resonance-enhanced SWIR organic photodetectors</span></a></li>
+        <li><a href="https://doi.org/10.1021/acsenergylett.3c00272"><img src="covers/acs-energy-lett-2023-v8-n5.jpg" alt="ACS Energy Letters cover, May 2023 · 8(5)" width="480" height="638" loading="lazy"><b>ACS Energy Letters</b><span>May 2023 · 8(5)</span><span class="ct">Thermal stress in organic photodetectors</span></a></li>
+        <li><a href="https://doi.org/10.1021/acs.jpcc.9b09023"><img src="covers/j-phys-chem-c-2019-v123-n46.jpg" alt="J. Phys. Chem. C cover, Nov 2019 · 123(46)" width="480" height="638" loading="lazy"><b>J. Phys. Chem. C</b><span>Nov 2019 · 123(46)</span><span class="ct">Resonant Faraday rotation in magnetoplasmonic nanohole arrays</span></a></li>
+      </ul>
+      <p class="credit">Cover images © American Chemical Society, Wiley-VCH and Cell Press.</p>
+    </div>
+    <div class="tools" role="group" aria-label="Filter publications">
+      <button class="chip" data-t="all" aria-pressed="true">All</button>
+      <button class="chip" data-t="opd" aria-pressed="false">Organic photodetectors &amp; solar cells</button>
+      <button class="chip" data-t="h2" aria-pressed="false">Hydrogen sensors</button>
+      <button class="chip" data-t="optics" aria-pressed="false">Optics &amp; photonics</button>
+      <button class="chip" data-t="spin" aria-pressed="false">Spintronics</button>
+    </div>
+    <div class="tools">
+      <input class="search" id="q" type="search" placeholder="Search titles, authors, journals" aria-label="Search publications">
+      <label class="check"><input type="checkbox" id="lead"> Lead-author papers only</label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div id="pubs"></div>
+    </div>
+    <div class="panel" id="patents" role="tabpanel" aria-labelledby="tab-patents" hidden>
+      <ol class="plist">
+        <li>Larsen, G. K.; Nguyen, T. D.; Pham, M. T.; <b>Luong, H. M.</b> US Patent Application 18/105,071.</li>
+        <li>Nguyen, T.-Q.; <b>Luong, H. M.</b>; et al. US Provisional Patent Application 63/808,794.</li>
+        <li><b>Luong, H. M.</b>; Chae, S.; Nguyen, T.-Q. University of California Invention Disclosure UC2022-797.</li>
+      </ol>
+    </div>
+    <div class="panel" id="thesis" role="tabpanel" aria-labelledby="tab-thesis" hidden>
+      <ul class="plist">
+        <li><b>Luong, H. M.</b> Magneto-Optical Plasmonic Nanostructures and Devices Using Composite Materials. Ph.D. dissertation, Department of Physics and Astronomy, University of Georgia, 2021. Advisors: Prof. Tho Nguyen and Prof. Yiping Zhao. <a href="https://openscholar.uga.edu/record/4777">Read it at UGA Open Scholar</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Hoang M. Luong · Department of Electrical Engineering, Chulalongkorn University</span><span>Last updated December 2026</span></div></footer>
+
+<script src="pubs.js"></script>
+<script>
+{
+  const NAMES = { opd: 'Organic photodetectors', h2: 'Hydrogen sensors', optics: 'Optics', spin: 'Spintronics' };
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const me = /(Luong, H\. ?M\.?|Luong, M\. H\.|Hoang, L\. M\.)([†*]?)/;
+  const isLead = p => /^(Luong|Hoang, L)/.test(p.c) || /Luong, H\. ?M\.? ?[†*]/.test(p.c);
+  const box = document.getElementById('pubs'), count = document.getElementById('count');
+  const q = document.getElementById('q'), lead = document.getElementById('lead');
+  const chips = [...document.querySelectorAll('.chip')];
+  let theme = 'all';
+  const all = (window.PUBS || []).slice().sort((a, b) => b.y - a.y);
+
+  function render() {
+    const s = q.value.trim().toLowerCase();
+    const list = all.filter(p => (theme === 'all' || p.t === theme) && (!lead.checked || isLead(p)) && (!s || p.c.toLowerCase().includes(s)));
+    count.textContent = list.length + ' of ' + all.length + ' publications';
+    if (!list.length) { box.innerHTML = '<p class="empty">No publications match. Try another word or filter.</p>'; return; }
+    let html = '', yr = null;
+    for (const p of list) {
+      if (p.y !== yr) { if (yr !== null) html += '</ul>'; yr = p.y; html += '<p class="yr">' + yr + '</p><ul class="pubs">'; }
+      const cite = esc(p.c).replace(me, '<b>$1$2</b>');
+      html += '<li>' + cite +
+        ' <a class="doi" href="https://doi.org/' + esc(p.doi) + '">doi:' + esc(p.doi) + '</a>' +
+        (p.cover ? '<span class="tag cov">Journal cover</span>' : '') +
+        (p.kind === 'proc' ? '<span class="tag">Proceedings</span>' : p.kind === 'chapter' ? '<span class="tag">Book chapter</span>' : '') +
+        (theme === 'all' ? '<span class="tag">' + esc(NAMES[p.t] || '') + '</span>' : '') +
+        (p.note ? '<br><span class="mute">' + esc(p.note) + '</span>' : '') + '</li>';
+    }
+    box.innerHTML = html + '</ul>';
+  }
+  chips.forEach(c => c.addEventListener('click', () => {
+    theme = c.dataset.t;
+    chips.forEach(x => x.setAttribute('aria-pressed', String(x === c)));
+    render();
+  }));
+  q.addEventListener('input', render);
+  lead.addEventListener('change', render);
+  render();
+}
+</script>
+<script>
+{
+  document.querySelectorAll('a.em').forEach(a => {
+    a.href = 'mailto:' + ['hoang.l', 'chula.ac.th'].join(String.fromCharCode(64));
+  });
+  const N = window.NEWS || [];
+  const li = n => '<li><time>' + n.d + '</time><div>' + n.t + '</div></li>';
+  const all = document.getElementById('news-all'), latest = document.getElementById('news-latest');
+  if (all) all.innerHTML = N.map(li).join('');
+  if (latest) latest.innerHTML = N.slice(0, 3).map(li).join('');
+}
+</script>
+<script>
+{
+  const tabs = [...document.querySelectorAll('.ptabs [role=tab]')];
+  const show = id => {
+    if (!document.getElementById(id)) id = 'papers';
+    tabs.forEach(t => {
+      const on = t.getAttribute('aria-controls') === id;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => { const id = t.getAttribute('aria-controls'); show(id); history.replaceState(null, '', id === 'papers' ? location.pathname : '#' + id); });
+    t.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+      n.focus(); n.click();
+    });
+  });
+  show(location.hash.slice(1) || 'papers');
+  addEventListener('hashchange', () => show(location.hash.slice(1) || 'papers'));
+}
+</script>
+</body>
+</html>
